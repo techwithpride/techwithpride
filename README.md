@@ -8,7 +8,7 @@
 * PatchPilot-Security Tool | Open-source AI security tool (Gemma 4 + FastAPI) | Python, FastAPI
 ## 🛠️ Skills
 *Languages: Java, Python, C
-*Focus areas: Data Science • Applied Software Engineering • OOP •AI tools
+*Focus areas: Data Science , Applied Software Engineering.
 *Tools: FastAPI • Git/GitHub • Kali Linux
 ## 🌱 Currently
     -Building a strong base in Java, OOP, and Python
